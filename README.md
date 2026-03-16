@@ -55,7 +55,7 @@ A production-ready RESTful API for managing web bookmarks, built with **Spring B
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/bookmark-api.git
+git clone https://github.com/vanessazlh/bookmark-api.git
 cd bookmark-api
 
 # Start PostgreSQL + the app
@@ -141,7 +141,3 @@ src/main/java/com/vanessa/bookmarkapi/
 ├── security/         # JWT filter, provider, SecurityConfig
 └── service/          # Business logic
 ```
-
-## License
-
-MIT
