@@ -1,5 +1,7 @@
 # Bookmark Manager API
 
+[![gitcgr](https://gitcgr.com/badge/vanessazlh/bookmark-api.svg)](https://gitcgr.com/vanessazlh/bookmark-api)
+
 A production-ready RESTful API for managing web bookmarks, built with **Spring Boot 3** and **Java 17**.
 
 ## Features
